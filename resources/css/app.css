@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --font-display: 'Fraunces', serif;
+
+    --color-tea: #d15a3a;
+    --color-tea-soft: #f3bca8;
+    --color-tea-light: #fde5d2;
+    --color-plum: #5e2a55;
+    --color-plum-soft: #b98ab0;
+    --color-plum-light: #ead5e6;
+    --color-mint: #6fb89a;
+    --color-mint-soft: #bfe6d1;
+    --color-mint-light: #e1efe5;
+    --color-sun: #f2b94e;
+    --color-sun-soft: #fbe1a4;
+    --color-sun-light: #fbebcf;
+    --color-sky: #7ea5c4;
+    --color-sky-soft: #cfe2ee;
+    --color-sky-light: #d9e6f0;
+    --color-lavender: #9b8bbf;
+    --color-lavender-soft: #e1d9f0;
+    --color-cream: #fff3d9;
+    --color-parchment: #f3ece0;
+    --color-ink: #2a1f1a;
+    --color-ink-soft: #5b4a3f;
+    --color-ink-faint: #a59480;
+}
+
+:root {
+    --surface: #fff5de;
+    --surface-alt: rgba(255, 245, 222, .70);
+    --surface-chip: rgba(255, 255, 255, .55);
+    --surface-border: rgba(242, 185, 78, .30);
+    --surface-divider: rgba(42, 31, 26, .06);
+    --surface-divider-heavy: rgba(42, 31, 26, .08);
+    --button-ghost: rgba(42, 31, 26, .06);
+    --toggle-inactive: rgba(42, 31, 26, .20);
+    --border-subtle: rgba(42, 31, 26, .15);
+    --parchment-darker: #efe6d3;
+}
+
+html[data-theme="dark"] {
+    --color-ink: #f0e4d0;
+    --color-ink-soft: #c0a080;
+    --color-ink-faint: #7a6050;
+    --color-cream: #2a1d13;
+    --color-parchment: #1c1208;
+    --surface: #2c1e13;
+    --surface-alt: rgba(44, 30, 16, .92);
+    --surface-chip: rgba(55, 36, 20, .80);
+    --surface-border: rgba(242, 185, 78, .18);
+    --surface-divider: rgba(243, 224, 196, .08);
+    --surface-divider-heavy: rgba(243, 224, 196, .10);
+    --button-ghost: rgba(243, 224, 196, .10);
+    --toggle-inactive: rgba(243, 224, 196, .22);
+    --border-subtle: rgba(243, 224, 196, .18);
+    --parchment-darker: #1a0e08;
+}
+
+html, body {
+    background:
+        radial-gradient(800px 500px at 15% -5%, #f6d9c4 0%, transparent 55%),
+        radial-gradient(700px 500px at 90% 5%, #e2d3ec 0%, transparent 55%),
+        radial-gradient(800px 600px at 50% 110%, #d8e8dd 0%, transparent 55%),
+        #f3ece0;
+    min-height: 100vh;
+}
+
+html[data-theme="dark"] body {
+    background:
+        radial-gradient(800px 500px at 15% -5%, rgba(90, 35, 10, .35) 0%, transparent 55%),
+        radial-gradient(700px 500px at 90% 5%, rgba(65, 20, 60, .25) 0%, transparent 55%),
+        radial-gradient(800px 600px at 50% 110%, rgba(15, 45, 28, .25) 0%, transparent 55%),
+        #1c1208;
+    min-height: 100vh;
+}
